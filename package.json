@@ -1,0 +1,21 @@
+{
+  "name": "networking-crm",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Privacy-first networking CRM — static site, no backend, optional AI copilot.",
+  "type": "module",
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "lint": "eslint .",
+    "validate:html": "html-validate index.html",
+    "check": "npm run lint && npm run validate:html"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.0",
+    "eslint": "^10.0.0",
+    "html-validate": "^11.0.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
