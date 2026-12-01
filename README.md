@@ -2,7 +2,7 @@
 
 A privacy-first networking CRM for people who treat relationships as an asset: log every professional you meet, see who is going cold, schedule the next touch, and draft the message you have been putting off.
 
-Built as a portfolio project and used as a real working tool. No backend, no account, no analytics — your records stay in the browser you opened them in.
+Built as a portfolio project and used as a real working tool. No backend, no account, no analytics - your records stay in the browser you opened them in.
 
 [**Live demo →**](https://atulprasad98.github.io/Networking-CRM/) · [Report a bug](https://github.com/AtulPrasad98/Networking-CRM/issues) · [Security policy](SECURITY.md)
 
@@ -10,15 +10,15 @@ Built as a portfolio project and used as a real working tool. No backend, no acc
 
 ## What it does
 
-- **Dashboard** — network size, high-priority count, follow-ups due in the next seven days, and a real response rate.
-- **Master contacts** — searchable table with status, priority, response and interaction history, plus saved views for mentors/alumni, recruiters and consulting.
-- **Priority connections** — the relationships that deserve deliberate attention.
-- **Follow-up queue** — all pending, this week, or overdue, sorted by date.
-- **Calendar** — a month view of every follow-up you have committed to.
-- **Target companies** — dream companies, application stage, hiring status and the skills gap to close.
-- **Outreach templates** — six tested message patterns you can copy and personalise.
-- **Insights journal** — what recruiters and contacts actually told you, grouped by theme.
-- **Data & backup** — JSON backup/restore, CSV export for spreadsheets, sample data, and a clean erase.
+- **Dashboard** - network size, high-priority count, follow-ups due in the next seven days, and a real response rate.
+- **Master contacts** - searchable table with status, priority, response and interaction history, plus saved views for mentors/alumni, recruiters and consulting.
+- **Priority connections** - the relationships that deserve deliberate attention.
+- **Follow-up queue** - all pending, this week, or overdue, sorted by date.
+- **Calendar** - a month view of every follow-up you have committed to.
+- **Target companies** - dream companies, application stage, hiring status and the skills gap to close.
+- **Outreach templates** - six tested message patterns you can copy and personalise.
+- **Insights journal** - what recruiters and contacts actually told you, grouped by theme.
+- **Data & backup** - JSON backup/restore, CSV export for spreadsheets, sample data, and a clean erase.
 
 ## What changed in v2
 
@@ -82,7 +82,7 @@ Open **AI Copilot → settings**, pick a provider, paste a key, and the panel ca
 
 - No analytics, no cookies, no third-party requests. Fonts are self-hosted.
 - Records live in `localStorage` under `nvcrm.v2.state` and never leave the device unless you export them or explicitly send them to a model provider.
-- Clearing site data deletes your records. Export a backup first — that is the whole reason the backup button exists.
+- Clearing site data deletes your records. Export a backup first - that is the whole reason the backup button exists.
 
 ## Run locally
 
